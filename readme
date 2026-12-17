@@ -1,0 +1,7 @@
+# Robótica e Cinema para um grupo de 4 pessoas:
+robotica esta aberta e possui 4 vagas, cinema possui 8 mas está fechada
+#
+# Se precisasse sobrar uma vaga após acomodar o grupo (regra e resultado):
+teria que mudar a condição de comparação em vez de aceitar vagas iguauis ao tamanho do grupo, exigiria uma vaga a mais
+
+# Trecho que decide a inclusão:
